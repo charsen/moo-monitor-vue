@@ -1,6 +1,6 @@
 # Changelog
 
-## 未发布
+## 0.3.16 — 2026-12-28
 
 sourcemap 上传改为**云端签票据 + 直传七牛 + confirm**(对齐 moo-scaffold-cloud `/api/v1/uploads` 契约):
 
